@@ -196,7 +196,7 @@ public final class Conditions {
             }
         }));
         add(phobia("aero", "Аэрофобия", 10, "Боязнь полётов.", p -> {
-            if (p.isFallFlying()) {
+            if (p.isGliding()) {
                 eff(p, NAUSEA, 0, 100); eff(p, WEAKNESS, 0, 60);
                 if (oneIn(3)) { hurt(p, 1f); msg(p, "§cВам плохо от полёта!"); }
             }
